@@ -1,8 +1,6 @@
 
 ⚠️ **Work in progress**
 
-# The road to 1.0.0
-
 `pond` started life as a small project intended to make working with a large number of [fish shell](https://fishshell.com) environment variables a little easier, or at least more manageable than adding everything to `~/fish/config.fish`.
 
 Its primary goals were two-fold:
